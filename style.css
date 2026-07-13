@@ -1,0 +1,43 @@
+:root {
+  --bg: #070710;
+  --surface: #12121e;
+  --line: #23233a;
+  --text: #f2f2f8;
+  --dim: #9a9ab0;
+  --accent: #ff5a76;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+main { max-width: 680px; margin: 0 auto; padding: 48px 24px 96px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 40px; }
+header .mark {
+  width: 40px; height: 40px; border-radius: 12px;
+  background: linear-gradient(135deg, var(--accent), #ff5a7680);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: 20px; color: #fff;
+}
+header a { color: var(--text); text-decoration: none; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
+h1 { font-size: 32px; letter-spacing: -0.5px; margin: 0 0 4px; }
+h2 { font-size: 19px; margin: 32px 0 8px; }
+p, li { color: var(--dim); }
+strong { color: var(--text); }
+a { color: var(--accent); }
+.updated { font-size: 13px; color: var(--dim); margin-bottom: 32px; }
+.card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+  padding: 20px 24px; margin: 16px 0;
+}
+.card p { margin: 0; }
+nav.docs { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; }
+nav.docs a {
+  display: block; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 14px; padding: 18px 22px; color: var(--text);
+  text-decoration: none; font-weight: 600;
+}
+nav.docs a span { display: block; font-weight: 400; font-size: 14px; color: var(--dim); margin-top: 2px; }
+footer { margin-top: 64px; font-size: 13px; color: var(--dim); border-top: 1px solid var(--line); padding-top: 24px; }
